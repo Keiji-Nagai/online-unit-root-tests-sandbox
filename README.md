@@ -4,7 +4,7 @@ A practice repository for learning Git and GitHub.
 
 ## About
 
-This is a sandbox for experimentng with version control, created while
+This is a sandbox for experimenting with version control, created while
 setting up a reproducible workflow for managing research code and papers
 on efficient unit root tests.
 
